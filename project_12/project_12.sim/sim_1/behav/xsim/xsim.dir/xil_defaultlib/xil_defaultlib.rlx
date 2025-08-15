@@ -1,0 +1,8 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/Users/hp/project_12/project_12.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/Users/hp/project_12/project_12.srcs/sim_1/new/clock.v,1730895276,verilog,,,,clock,,,,,,,,
+C:/Users/hp/project_12/project_12.srcs/sources_1/new/counter.v,1730894595,verilog,,C:/Users/hp/project_12/project_12.srcs/sources_1/new/trafficlight1.v,,counter,,,,,,,,
+C:/Users/hp/project_12/project_12.srcs/sources_1/new/trafficlight1.v,1730895148,verilog,,C:/Users/hp/project_12/project_12.srcs/sim_1/new/clock.v,,trafficlight1,,,,,,,,
